@@ -1,0 +1,6 @@
+title: "How to Master PHP: The Complete 2027 Roadmap (Modern PHP, Laravel and Symfony)"
+description: "How to master PHP in 2027: a free, staged roadmap for modern PHP 8.5/8.6, Laravel 13 and Symfony 8 with time estimates, best free courses and docs, Composer, testing, PHPStan, security, deployment, projects and FAQs."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
